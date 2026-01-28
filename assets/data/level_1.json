@@ -1,0 +1,45 @@
+{
+    "choosePanel": {
+        "level": 1,
+        "image": {
+            "key": "planet-1"
+        },
+        "label": {
+            "x": -55,
+            "y": -80,
+            "size": 24,
+            "font": "future",
+            "color": "0xaecfed",  
+            "text": "Level 1"
+        }
+    },
+    "items": [
+        { "x": 100, "y": -60, "speed": 100, "texture": "shield_item", "itemValue": 40, "delay": 5000 },
+        { "x": 200, "y": -60, "speed": 120, "texture": "shield_item", "itemValue": 40, "delay": 7000 },
+        { "x": 200, "y": -60, "speed": 120, "texture": "shield_item", "itemValue": 40, "delay": 9000 }
+    ],
+    "fleet": {
+        "marginX": 10, 
+        "marginY": 10,
+        "groups": {
+            "row_1": [
+                { "y": 100, "key": "ships_group_1", "delay": 1000 },
+                { "y": 100, "key": "ships_group_1", "delay": 2000 },
+                { "y": 100, "key": "ships_group_1", "delay": 4000 },
+                { "y": 100, "key": "ships_group_1", "delay": 5000 }
+            ],
+            "row_2": [
+                { "y": 150, "key": "ships_group_1", "delay": 6000 },
+                { "y": 150, "key": "ships_group_1", "delay": 7000 },
+                { "y": 150, "key": "ships_group_1", "delay": 8000 },
+                { "y": 150, "key": "ships_group_1", "delay": 9000 }
+            ],
+            "row_3": [
+                { "y": 200, "key": "ships_group_1", "delay": 10000 },
+                { "y": 200, "key": "ships_group_1", "delay": 11000 },
+                { "y": 200, "key": "ships_group_1", "delay": 12000 },
+                { "y": 200, "key": "ships_group_1", "delay": 13000 }
+            ]
+        }
+    }
+}

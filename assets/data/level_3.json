@@ -1,0 +1,43 @@
+{
+    "choosePanel": {
+        "level": 3,
+        "locked": true,
+        "image": {
+            "key": "planet-3"
+        },
+        "label": {
+            "x": -55,
+            "y": -80,
+            "size": 24,
+            "font": "future",
+            "color": "0xaecfed",  
+            "text": "Level 3"
+        }
+    },
+    "items": [
+        { "x": 100, "y": -60, "speed": 100, "texture": "shield_item", "itemValue": 40, "delay": 5000 },
+        { "x": 200, "y": -60, "speed": 150, "texture": "shield_item", "itemValue": 40, "delay": 10000 }
+    ],
+    "fleet": {
+        "groups": {
+            "row_1": [
+                { "y": 100, "key": "ships_group_3", "delay": 1000 },
+                { "y": 100, "key": "ships_group_3", "delay": 2000 },
+                { "y": 100, "key": "ships_group_3", "delay": 3000 },
+                { "y": 100, "key": "ships_group_3", "delay": 4000 }
+            ],
+            "row_2": [
+                { "y": 150, "key": "ships_group_2", "delay": 5000 },
+                { "y": 150, "key": "ships_group_3", "delay": 6000 },
+                { "y": 150, "key": "ships_group_3", "delay": 7000 },
+                { "y": 150, "key": "ships_group_2", "delay": 8000 }
+            ],
+            "row_3": [
+                { "y": 200, "key": "ships_group_2", "delay": 9000 },
+                { "y": 200, "key": "ships_group_3", "delay": 10000 },
+                { "y": 200, "key": "ships_group_3", "delay": 11000 },
+                { "y": 200, "key": "ships_group_2", "delay": 12000 }
+            ]           
+        }
+    }
+}

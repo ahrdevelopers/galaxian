@@ -1,0 +1,44 @@
+{
+    "ship-1": { 
+        "texture": "enemy_ship_1",
+        "scoreBonus": 20,
+        "explosion": "enemy_explosion",
+        "gun": { 
+            "fireRate": 3500,
+            "offsetY": 10,
+            "maxShoots": 1,
+            "bullet": { 
+                "texture": "enemy_laser_ammo",
+                "speed": 0.2
+            } 
+        }
+    },
+    "ship-2": { 
+        "texture": "enemy_ship_2",
+        "scoreBonus": 25,
+        "explosion": "enemy_explosion",
+        "gun": { 
+            "fireRate": 2500,
+            "offsetY": 10,
+            "maxShoots": 2,
+            "bullet": { 
+                "texture": "enemy_laser_ammo",
+                "speed": 0.3
+            } 
+        }
+    },
+    "ship-3": { 
+        "texture": "enemy_ship_3",
+        "scoreBonus": 35,
+        "explosion": "enemy_explosion",
+        "gun": { 
+            "fireRate": 2000,
+            "offsetY": 10,
+            "maxShoots": 3,
+            "bullet": { 
+                "texture": "enemy_laser_ammo",
+                "speed": 0.4
+            } 
+        }
+    }
+}
